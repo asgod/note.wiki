@@ -27,3 +27,8 @@ apt-get autoremove <package>
 dpkg -l |grep ^rc|awk '{print $2}' |sudo xargs dpkg -P
 ```
 当然如果要删除暂存的软件安装包，也可以再使用clean命令。
+
+`完全卸载编译安装`
+```
+sudo find /usr/local -depth -iname 'git*' -exec rm -rf  {} \;
+```
